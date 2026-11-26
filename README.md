@@ -2,9 +2,9 @@
 <img align="right" src="octocat-1741181845513.png" width="200" alt="Octocat"/>
 
 **Engenheira de Software** formada pela UnB/FCTE
-- 💻 Desenvolvedora **Java** e coordenação de operações em time que atende o setor público
-- 🌱 Me interesso por **Gestão de Projetos**, **Machine/Deep Learning** e **Ciência de Dados**
-- 🧪 Do embarcado ao distribuído: sistemas paralelos, deep learning e IoT
+- 📋 Gestão de projetos e operações de TI em um time que atende o setor público
+- 🔬 Pesquisa em Deep Learning e interpretabilidade (XAI) aplicados à saúde
+- 💻 Base técnica em Java, Python, SQL, Docker e Kubernetes
 
 ### 🚀 Projetos em destaque
 
@@ -16,6 +16,7 @@
 | **[Gov.br — Engenharia de Requisitos](https://github.com/esteerlino/2024.1-Gov.br)** | Elicitação e análise de requisitos do aplicativo gov.br, aplicando boas práticas de engenharia de requisitos | `Requisitos` `Análise` |
 | **[Querido Diário](https://github.com/esteerlino/T2G4-Querido-Diario)** | Contribuição ao projeto open source de diários oficiais brasileiros, via Residência TIC | `Open Source` `Docs` |
 | **[OnlineJudge — IHC](https://github.com/esteerlino/2023.2-OnlineJudge)** | Avaliação de usabilidade e propostas de redesenho de interface para plataforma de juiz online | `UX/IHC` `Design` |
+| **Classificação de esquizofrenia com CNNs 3D (TCC)** | fMRI, comparação de arquiteturas e Grad-CAM, publicado no SEB e no WVC. Repositório privado | `PyTorch` `XAI` |
 
 ### Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esterlino)
